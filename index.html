@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savitri Boutique | Custom Ethnic Wear</title>
+  <style>
+    :root {
+      --primary: #4a0e1c;
+      --accent: #c5a059;
+      --cream: #faf6f0;
+      --dark: #2c2c2c;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Georgia, "Noto Serif Gujarati", serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid rgba(74, 14, 28, 0.12);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { color: var(--primary); font-size: 1.6rem; font-weight: 700; }
+    nav a {
+      color: var(--primary);
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .hero {
+      min-height: 70vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--white);
+      background:
+        linear-gradient(rgba(74, 14, 28, 0.72), rgba(74, 14, 28, 0.72)),
+        url("image_03.jpg") center/cover no-repeat;
+      padding: 4rem 1.5rem;
+    }
+    .hero h1 { font-size: clamp(2.5rem, 7vw, 5.5rem); line-height: 1.05; }
+    .hero p { max-width: 650px; margin: 1.25rem auto 2rem; font-size: 1.1rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.85rem 1.5rem;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    section { padding: 4.5rem 5%; }
+    .section-heading { text-align: center; margin-bottom: 2.5rem; }
+    .section-heading h2 { color: var(--primary); font-size: clamp(2rem, 4vw, 3.2rem); }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .image_03 {
+      background: var(--white);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      box-shadow: 0 8px 25px rgba(74, 14, 28, 0.08);
+    }
+    .image_03 img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+    }
+    .image_03 h3 { color: var(--primary); padding: 1rem 1.25rem 0; }
+    .image_03 p { color: #666; padding: 0.25rem 1.25rem 1.25rem; }
+    .contact-split {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .location-box {
+      background: var(--white);
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+      padding: 2rem;
+    }
+    .location-box h2 { color: var(--primary); margin-bottom: 1rem; }
+    .location-detail { margin-bottom: 1.25rem; }
+    .location-detail strong { color: var(--primary); display: block; }
+    .map-frame { width: 100%; height: 300px; border: 0; }
+    footer {
+      background: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 5%;
+    }
+    @media (max-width: 760px) {
+      header { align-items: flex-start; }
+      nav a { display: inline-block; margin: 0.25rem 0 0 0.75rem; }
+      .gallery, .contact-split { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Savitri Boutique</div>
+    <nav aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Savitri Boutique</h1>
+        <p>Custom ethnic wear, handcrafted blouses, sarees, and lehengas made with care.</p>
+        <a class="btn" href="#visit">Visit Our Boutique</a>
+      </div>
+    </section>
+
+    <section id="collection">
+      <div class="section-heading">
+        <h2>Our Collection</h2>
+      </div>
+      <div class="gallery">
+        <article class="image_03">
+          <img src="image_02.jpg" alt="Pink designer blouse with gold trim">
+          <h3>Designer Blouses</h3>
+          <p>Custom fitted and individually designed.</p>
+        </article>
+        <article class="image_03">
+          <img src="image_23.jpg" alt="Turquoise blouse on a boutique mannequin">
+          <h3>Mannequin Styles</h3>
+          <p>Modern cuts for traditional celebrations.</p>
+        </article>
+        <article class="image_03">
+          <img src="image_04.jpg" alt="Detailed embroidered blouse back">
+          <h3>Embroidered Saree Blouses</h3>
+          <p>Intricate detailing for elegant saree looks.</p>
+        </article>
+        <article class="image_03">
+          <img src="image_26.jpg" alt="Lehenga display on mannequin">
+          <h3>Lehengas</h3>
+          <p>Statement pieces for weddings and occasions.</p>
+        </article>
+        <article class="image_03">
+          <img src="image_05.jpg" alt="Blue designer saree blouse">
+          <h3>Saree Blouses</h3>
+          <p>Tailored finishes with traditional character.</p>
+        </article>
+        <article class="image_03">
+          <img src="image_03.jpg" alt="Savitri Boutique storefront">
+          <h3>Our Boutique</h3>
+          <p>Visit our Ghodasar store to explore the collection.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="contact-split">
+        <div class="location-box">
+          <h2>Visit Our Store</h2>
+          <div class="location-detail">
+            <strong>Address</strong>
+            3, vraj bhumi society, nearby p.d pandya college road, Ghodasar, Ahmedabad
+          </div>
+          <a class="btn"
+             href="https://www.google.com/maps/search/?api=1&amp;query=3%2C%20vraj%20bhumi%20society%2C%20nearby%20p.d%20pandya%20college%20road%2C%20Ghodasar%2C%20Ahmedabad"
+             target="_blank"
+             rel="noopener">Get Directions</a>
+        </div>
+        <iframe
+          class="map-frame"
+          title="Map to Savitri Boutique"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=3%2C%20vraj%20bhumi%20society%2C%20nearby%20p.d%20pandya%20college%20road%2C%20Ghodasar%2C%20Ahmedabad&amp;output=embed">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Savitri Boutique</p>
+  </footer>
+</body>
+</html>
