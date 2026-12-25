@@ -89,11 +89,20 @@
     .btn-submit:hover {
       background-color: #1ebe5d;
     }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.25rem;
+      color: #881337;
+      text-decoration: none;
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
 
   <div class="login-card">
+    <a class="back-link" href="index.html">&larr; Back to Boutique</a>
     <h1 class="brand-name">Savitri Boutique</h1>
     <p class="subtitle">Sign in with your details to connect via WhatsApp</p>
 
@@ -127,7 +136,7 @@
       const message = `Welcome to Savitri Boutique!\nNew Customer Sign-In:\nName: ${name}\nMobile No: ${mobile}`;
 
       // Open WhatsApp with the encoded message
-      const whatsappURL = `https://wa.me{myWhatsAppNumber}?text=${encodeURIComponent(message)}`;
+      const whatsappURL = `https://wa.me/${myWhatsAppNumber}?text=${encodeURIComponent(message)}`;
       window.open(whatsappURL, "_blank");
     });
   </script>
